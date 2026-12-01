@@ -18,7 +18,7 @@ Introduce my background, career interests, and future work to classmates, review
 
 - About: education and experience, using confirmed information.
 
-- Projects: clearly labeled spaces for future work.
+- Projects: selected project links and contribution summaries.
 
 
 
@@ -31,12 +31,12 @@ Sources checked November 11, 2026:
 
 
 
-- [Coinbase — Forward Deployed Engineer Intern (HR Technology)](https://www.coinbase.com/careers/positions/8175510): summer 2027; includes stakeholder collaboration and substantial software development.
+- [Coinbase - Forward Deployed Engineer Intern (HR Technology)](https://www.coinbase.com/careers/positions/8175510): summer 2027; includes stakeholder collaboration and substantial software development.
 
-- [Walmart — Summer 2027 Intern: Cybersecurity Undergrad](https://careers.walmart.com/us/en/jobs/R-2630025): possible paths include intrusion analysis, cyber intelligence, and application security; placement varies.
+- [Walmart - Summer 2027 Intern: Cybersecurity Undergrad](https://careers.walmart.com/us/en/jobs/R-2630025): possible paths include intrusion analysis, cyber intelligence, and application security; placement varies.
 
 
-Finding → design decision: Investigation-focused cybersecurity is closer to my stated interests. The homepage therefore emphasizes threat investigation and web/database security. These are interests, not claims of professional expertise.
+Finding  design decision: Investigation-focused cybersecurity is closer to my stated interests. The homepage therefore emphasizes threat investigation and web/database security. These are interests, not claims of professional expertise.
 
 
 Assumptions and limits: A low-coding placement is not guaranteed. Employer acceptance of a specific major and individual eligibility are not established by this comparison. Role availability can change after the checked date.
@@ -57,10 +57,10 @@ No peer review has been recorded yet. Record incoming feedback, the decision, a 
 
 ## November 12: research expansion
 
-Added a Research navigation link. Retained Coinbase and Walmart as the original comparison; added Insmed and Adobe internships, Expel’s SOC role, and a clearly closed Fiserv reference. Each role links to its original employer source and distinguishes dated availability, requirements, and coding expectations.
+Added a Research navigation link. Retained Coinbase and Walmart as the original comparison; added Insmed and Adobe internships, Expel's SOC role, and a clearly closed Fiserv reference. Each role links to its original employer source and distinguishes dated availability, requirements, and coding expectations.
 
 
-Expel and Insmed were checked in the browser. Adobe’s direct page was unreadable; its employer-indexed description is identified accordingly. Fiserv’s published deadline has passed. Full-time roles are career references rather than a claim of current personal eligibility.
+Expel and Insmed were checked in the browser. Adobe's direct page was unreadable; its employer-indexed description is identified accordingly. Fiserv's published deadline has passed. Full-time roles are career references rather than a claim of current personal eligibility.
 
 
 Proposed skill exercises are not completed projects. Peer review remains pending.
@@ -80,7 +80,7 @@ Put my introduction, background, and projects on one scrolling page. This would 
 Keep Home, About, and Projects on separate pages, with career research available directly on GitHub. This keeps the website organized, but readers have to move between pages.
 
 ### My decision
-I chose separate pages because they give my portfolio room to grow. Classmates and potential internship employers can find my background and work through clear navigation.
+The original approach used separate pages. On December 1, I requested a single homepage with About Me, Work and Contact Me sections, reached through icons and labels at the top right. Existing About and Projects URLs remain available.
 
 ## User stories, essential features, and checks
 
@@ -105,3 +105,10 @@ My classmate submitted Issue #1 saying there was not enough content to review:
 https://github.com/Starlynn73/personal-portfolio/issues/1
 
 The career research is now organized into Markdown files on GitHub. My next step is to add actual project evidence and make it easier to find from the portfolio.
+
+
+## December 1: personal portfolio update
+
+Updated the homepage with About Me, Work and Contact Me sections and labeled navigation icons. Added On the Go (T-shirt project), Career Research and Still Coffee with website and repository links. Still Coffee is attributed as a team project with my role as contributor; specific implementation work is not claimed. Added GitHub and my supplied LinkedIn profile. Added my supplied r�sum� PDF with the link label "Derline Cosmeus's Resume"; it opens in a new tab.
+
+The existing About and Projects pages remain usable. The shared stylesheet retains styles for the project documentation. AI assisted with the HTML, CSS, illustrations and copy in this update. Browser visual review and peer retesting remain pending.
