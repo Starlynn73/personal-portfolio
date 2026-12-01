@@ -694,3 +694,7 @@ footer {
 @media(max-width:950px){.work-grid{gap:16px}.work-copy{padding:20px}.about-grid,.contact-section{gap:35px}.portfolio-hero{gap:30px}}
 @media(max-width:760px){.portfolio-header .nav{flex-wrap:nowrap;align-items:center;padding:14px 0;gap:10px}.portfolio-header .brand{font-size:16px;max-width:130px}.portfolio-header .brand span{display:block;font-size:14px}.section-nav{gap:2px;flex-wrap:nowrap}.section-nav a{flex-direction:column;gap:3px;padding:7px;font-size:14px}.section-nav svg{width:19px;height:19px}.portfolio-hero{padding:45px 0;grid-template-columns:1fr}.intro-panel{max-width:420px;width:100%;margin:auto;border-radius:85px 85px 12px 12px;padding:30px 20px}.monogram{width:140px;height:140px;font-size:52px}.about-grid,.contact-section,.work-grid{grid-template-columns:1fr}.work-grid{gap:26px}.project-art{height:220px}.project-art svg{width:175px;height:160px}.portfolio-section{scroll-margin-top:110px}.contact-section{gap:20px}}
 @media(max-width:380px){.portfolio-header .brand{font-size:14px;max-width:100px}.section-nav a{font-size:12px;padding:7px 5px}.section-nav svg{width:20px;height:20px}}
+
+/* Hero tagline sits in the right-hand column on wider screens. */
+.hero-motto{font:500 clamp(30px,3.4vw,46px)/1.2 Manrope,sans-serif;letter-spacing:-1.5px;color:#456741;margin:12px 0 28px;text-wrap:balance}
+@media(max-width:760px){.hero-motto{font-size:clamp(28px,7vw,38px);letter-spacing:-1px}}
