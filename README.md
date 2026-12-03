@@ -4,7 +4,12 @@ I'm a Business Information Systems student at NJIT exploring cybersecurity, thre
 
 ## Portfolio website
 
-[View my portfolio](https://starlynn73.github.io/personal-portfolio/)
+| Layout | Live website | Structure |
+| --- | --- | --- |
+| A / Green | [Open Layout A](https://starlynn73.github.io/personal-portfolio/) | Single-page About, Work and Contact |
+| B / Blue | [Open Layout B](https://starlynn73.github.io/personal-portfolio/layout-b/) | Separate Home, About, Work and Contact pages |
+
+Both remain published for comparison, with reciprocal footer links.
 
 The website includes About Me, Work and Contact Me sections, with project websites and repositories, GitHub, LinkedIn and a PDF résumé.
 

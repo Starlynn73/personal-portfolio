@@ -121,3 +121,12 @@ Expanded [Career Fieldnotes](https://starlynn73.github.io/career-research/) into
 Replaced stale research documents with links to the canonical role cards. The portfolio's research card now describes the expanded work. Rachel's site was reviewed for high-level content organization only; the implementation and writing were developed independently.
 
 Observed code checks: filters, search normalization, reset and empty states, browser-storage failure handling, saved-role persistence and role hash-link recovery passed in a Node-based DOM simulation. Static link/anchor checks and source IDs were also checked. These checks do not substitute for browser visual review or peer testing, which remain pending. AI assisted with research, drafting and code.
+
+
+## December 3: approved blue portfolio layout
+
+Implemented the second planned approach as [Layout B](https://starlynn73.github.io/personal-portfolio/layout-b/), a multipage portfolio with Home, About, Work and Contact. [Layout A](https://starlynn73.github.io/personal-portfolio/) remains the existing green single-page version. Both share the same background, projects, professional profiles and supplied resume. Each has access to the T-shirt, Still Coffee and portfolio repositories.
+
+The final reviewed design uses top navigation, deeper blue text, compact project rows, a larger introduction and a level rounded panel with italic lettering and a small laptop icon. The homepage includes a Resume button and a Get in touch with me section below My projects. The user rejected the large left-sidebar design and approved the final preview for publication.
+
+Static checks before publication: relative page links, section targets, shared PDF location, external profile and repository destinations, and new-tab PDF attributes were checked. The standalone review file demonstrates page switching, while the deployed version uses real HTML pages. The user reviewed and approved the appearance; automated browser visual checks and peer retesting remain unverified. AI assisted with drafting, implementation and code checks. The project record stays in the repository and is not linked as a public portfolio page.
