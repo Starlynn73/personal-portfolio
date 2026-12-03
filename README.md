@@ -6,7 +6,7 @@ I'm a Business Information Systems student at NJIT exploring cybersecurity, thre
 
 [View my portfolio](https://starlynn73.github.io/personal-portfolio/)
 
-The website introduces my background, interests, and project work. Unfinished projects are clearly labeled.
+The website includes About Me, Work and Contact Me sections, with project websites and repositories, GitHub, LinkedIn and a PDF résumé.
 
 ## Career research
 
@@ -16,7 +16,7 @@ My research compares FDE and cybersecurity opportunities, including responsibili
 - [Full-time positions](docs/full-time.md)
 - [Skills needed](docs/skills.md)
 
-Sources were checked November 11–12, 2026. Check the original employer listings for current availability. Listed requirements are not claims that I already have every skill.
+The [complete research website](https://starlynn73.github.io/career-research/) was reviewed December 2, 2026. It includes detailed role cards, a career comparison, skills preparation and a source log. Check original employer listings before applying. Requirements are not claims that I already have every skill.
 
 ## Planning and progress
 
@@ -41,7 +41,7 @@ The record includes:
 
 [View feedback and discussion](https://github.com/Starlynn73/personal-portfolio/issues/1)
 
-The research and planning record have been added. The next step is to add completed project evidence and check the changes with a reviewer. The reviewer retest is pending.
+The portfolio links to the T-shirt project, career research and Still Coffee. Code checks are recorded in the project record; real peer retesting remains pending.
 
 ## AI assistance
 

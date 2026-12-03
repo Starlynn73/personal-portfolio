@@ -112,3 +112,12 @@ The career research is now organized into Markdown files on GitHub. My next step
 Updated the homepage with About Me, Work and Contact Me sections and labeled navigation icons. Added On the Go (T-shirt project), Career Research and Still Coffee with website and repository links. Still Coffee is attributed as a team project with my role as contributor; specific implementation work is not claimed. Added GitHub and my supplied LinkedIn profile. Added my supplied r�sum� PDF with the link label "Derline Cosmeus's Resume"; it opens in a new tab.
 
 The existing About and Projects pages remain usable. The shared stylesheet retains styles for the project documentation. AI assisted with the HTML, CSS, illustrations and copy in this update. Browser visual review and peer retesting remain pending.
+
+
+## December 2: career research completion
+
+Expanded [Career Fieldnotes](https://starlynn73.github.io/career-research/) into a complete research journey: role definitions, six internship examples, two graduate benchmarks, required/preferred qualifications, a comparison, a skills-to-evidence map, proposed preparation and a dated source log. Employer facts, research assessments and proposed exercises are kept distinct. Direct-access failures and employer-indexed descriptions are labeled; no live application acceptance is claimed.
+
+Replaced stale research documents with links to the canonical role cards. The portfolio's research card now describes the expanded work. Rachel's site was reviewed for high-level content organization only; the implementation and writing were developed independently.
+
+Observed code checks: filters, search normalization, reset and empty states, browser-storage failure handling, saved-role persistence and role hash-link recovery passed in a Node-based DOM simulation. Static link/anchor checks and source IDs were also checked. These checks do not substitute for browser visual review or peer testing, which remain pending. AI assisted with research, drafting and code.

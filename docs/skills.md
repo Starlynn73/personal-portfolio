@@ -1,17 +1,16 @@
-# Skills needed
+# Skills and portfolio preparation
 
-Research preserved from the November 11–12, 2026 snapshot. Availability has not been rechecked during this format change. Follow the employer links for current details.
+The [complete skills-to-evidence map](https://starlynn73.github.io/career-research/#skills) connects employer expectations to proposed exercises.
 
-Suggested practice is a plan, not completed experience.
+| Area | Proposed evidence |
+| --- | --- |
+| Software delivery | A small application with documented checks |
+| Problem discovery | User problem, feedback and a short demo |
+| Investigation | A lab report using synthetic security data |
+| Risk and controls | A practice review and verification notes |
+| Systems and scripting | A tested configuration change |
+| Communication | A clear README and limitations |
 
-| Skill area | Employer evidence | Possible evidence to build |
-| --- | --- | --- |
-| Threat investigation | Walmart, Expel, Fiserv: alert triage and investigation. | A short report from an authorized security lab, separating evidence from assumptions. |
-| Security tools & systems | Expel: networking, operating systems, SIEM/EDR. Fiserv: CrowdStrike/Splunk. | A beginner log-analysis exercise with clearly explained findings. |
-| Web & cloud security | Insmed: configuration assessment and cloud concepts. Walmart: possible application-security placement. | A configuration-review checklist tested in a safe practice environment. |
-| Data analysis & scripting | Adobe: Python/SQL/Excel and automation. Insmed: scripting or infrastructure-as-code familiarity. | A small analysis or script with documented inputs, outputs, and limitations. |
-| Software & integrations | Coinbase: applications, APIs, data modeling, testing, and AI workflows. | A working integration with an explanation of the technical choices. This is the most coding-heavy path here. |
-| Communication | Coinbase: stakeholder discovery. Expel and Fiserv: clear findings and handoffs. | A concise explanation of a technical finding for a nontechnical reviewer. |
+These are suggested learning exercises, not completed projects, certifications or guarantees of eligibility. See the linked employer references on the website for what each posting actually requires.
 
-See [internship sources](internships.md) and [full-time sources](full-time.md).
-
+[Four-week preparation plan](https://starlynn73.github.io/career-research/#skills) / [Source log](https://starlynn73.github.io/career-research/#sources) / [Portfolio](https://starlynn73.github.io/personal-portfolio/)
