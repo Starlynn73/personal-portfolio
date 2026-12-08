@@ -141,3 +141,13 @@ Static checks before publication: relative page links, section targets, shared P
 **Contribution evidence:** The shared [Still Coffee research](https://github.com/rachr23/still-coffee/blob/main/docs/research.md), [plan](https://github.com/rachr23/still-coffee/blob/main/docs/plan.md) and [checks](https://github.com/rachr23/still-coffee/blob/main/docs/checks.md) document Derline's menu-first Version B selection, source review, AI-assisted revision direction, keyboard and shopping-bag testing, and persistence regression checks. They credit Rachell with the original concept and Version A. The portfolio now distinguishes direction, review and testing from AI-assisted code implementation.
 
 **Verification:** Static text, href/anchor consistency and GitHub Pages deployment checks are to be recorded after the implementation. Rachell's post-change uncoached retest remains pending; keep Issue #3 open until then.
+
+## December 7: Final portfolio layout selection
+
+**Selected layout: [Version A — Modern Editorial](https://starlynn73.github.io/personal-portfolio/).**
+
+I chose Version A because its clean, elegant appearance, serif typography, and forest green and cream palette best represent how I want to present myself professionally. Its single-page layout allows potential employers to find my background, projects, individual contributions, résumé, and professional profiles without navigating between multiple pages. Although Version B offers a more structured technology-focused design, I prefer the simplicity and flow of Version A.
+
+My classmate Rachell also preferred Version A for its single-page navigation. Based on her feedback in [Issue #3](https://github.com/Starlynn73/personal-portfolio/issues/3), I renamed Work to Projects and clarified my individual Still Coffee contributions in both versions. [Production deployment checks](https://github.com/Starlynn73/personal-portfolio/actions/runs/47977159195) succeeded; the independent peer retest remains pending.
+
+[Version B — Architectural Technology](https://starlynn73.github.io/personal-portfolio/layout-b/) remains available for comparison. Version A is my final launch choice.
