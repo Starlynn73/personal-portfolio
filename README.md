@@ -12,7 +12,7 @@ This project includes two approved design approaches. Both present the same back
 
 | Version | Design | Website |
 | --- | --- | --- |
-| A | Modern Editorial | [View Version A](https://starlynn73.github.io/personal-portfolio/) |
+| A | Modern Editorial | [View Version A](https://starlynn73.github.io/personal-portfolio/) — **Preferred choice** |
 | B | Architectural Technology | [View Version B](https://starlynn73.github.io/personal-portfolio/layout-b/) |
 
 ### Version A — Modern Editorial
