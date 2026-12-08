@@ -130,3 +130,14 @@ Implemented the second planned approach as [Layout B](https://starlynn73.github.
 The final reviewed design uses top navigation, deeper blue text, compact project rows, a larger introduction and a level rounded panel with italic lettering and a small laptop icon. The homepage includes a Resume button and a Get in touch with me section below My projects. The user rejected the large left-sidebar design and approved the final preview for publication.
 
 Static checks before publication: relative page links, section targets, shared PDF location, external profile and repository destinations, and new-tab PDF attributes were checked. The standalone review file demonstrates page switching, while the deployed version uses real HTML pages. The user reviewed and approved the appearance; automated browser visual checks and peer retesting remain unverified. AI assisted with drafting, implementation and code checks. The project record stays in the repository and is not linked as a public portfolio page.
+
+
+## December 7: Peer feedback — navigation labels and Still Coffee contributions
+
+[Issue #3](https://github.com/Starlynn73/personal-portfolio/issues/3) includes two comments from @rachr23. Rachell found the projects, skills, professional links and navigation easy to use. She preferred Version A for its single-page flow and suggested changing the visible **Work** label to **Projects** and explaining individual Still Coffee contributions.
+
+**Decision:** Implement both suggestions in published Version A and Version B; preserve their approved visual designs and existing routes/anchors. Update the additional older About and Projects pages for consistent wording, plus the README. The old `#work` anchor and `work.html` path are deliberately retained to avoid broken bookmarks while visitor-facing labels use **Projects**.
+
+**Contribution evidence:** The shared [Still Coffee research](https://github.com/rachr23/still-coffee/blob/main/docs/research.md), [plan](https://github.com/rachr23/still-coffee/blob/main/docs/plan.md) and [checks](https://github.com/rachr23/still-coffee/blob/main/docs/checks.md) document Derline's menu-first Version B selection, source review, AI-assisted revision direction, keyboard and shopping-bag testing, and persistence regression checks. They credit Rachell with the original concept and Version A. The portfolio now distinguishes direction, review and testing from AI-assisted code implementation.
+
+**Verification:** Static text, href/anchor consistency and GitHub Pages deployment checks are to be recorded after the implementation. Rachell's post-change uncoached retest remains pending; keep Issue #3 open until then.

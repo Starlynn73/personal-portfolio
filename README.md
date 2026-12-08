@@ -19,13 +19,13 @@ This project includes two approved design approaches. Both present the same back
 
 Version A uses a forest green and cream color palette, expressive serif typography, layered borders, and an editorial layout.
 
-The website follows a single-page structure, allowing visitors to move between the introduction, About, Work, and Contact sections using the navigation links. Projects are presented with visual references, summaries, and expandable case studies.
+The website follows a single-page structure, allowing visitors to move between the introduction, About, Projects, and Contact sections using the navigation links. Projects are presented with visual references, summaries, and expandable case studies.
 
 ### Version B — Architectural Technology
 
 Version B uses navy blue, blue accents, bold typography, angular details, and a structured layout influenced by technology-focused design.
 
-It separates the portfolio into Home, About, Work, and Contact pages. A sidebar supports desktop navigation, while a compact navigation menu is provided for smaller screens.
+It separates the portfolio into Home, About, Projects, and Contact pages. A sidebar supports desktop navigation, while a compact navigation menu is provided for smaller screens.
 
 The purpose of developing both versions was to explore how different design approaches could communicate the same information while maintaining a consistent personal identity.
 
@@ -61,7 +61,9 @@ The completed website includes career descriptions, six internship examples, two
 
 Still Coffee is a fictional coffee-shop website developed as a team project. The group explored two storefront approaches: one emphasizing the brand and another emphasizing the menu.
 
-I participated as a team contributor. Specific individual implementation responsibilities are not claimed here because they have not yet been confirmed against the shared project records.
+My documented contribution focused on Version B. I selected the menu-first approach, directed AI-assisted development and refinements to the menu and bag, order history, keyboard accessibility and persistence, independently reviewed research sources, and ran browser and regression checks. Rachell initiated the shop concept and Version A; AI assisted with the code. These are documented design, research and testing contributions, not a claim that I hand-coded the entire implementation.
+
+**Skills demonstrated:** Menu-first UX design, source evaluation, GitHub collaboration, accessibility and functional testing, browser storage concepts, and AI-assisted development.
 
 The project provided experience with collaboration, design comparison, and the importance of keeping a consistent customer experience. Both versions are academic prototypes without real payment processing.
 
